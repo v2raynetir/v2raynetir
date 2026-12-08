@@ -1,2 +1,4 @@
 vless://ba0e51f0-f359-11f1-82b8-f3f9d2ba3af8@74.208.164.9:10004?encryption=none&security=none&type=ws&path=%2Fvpnjantit#Omidrad1
 vless://cc5de400-f35a-11f1-b922-00163cfc0a8b@46.29.142.57:10004?encryption=none&security=none&type=ws&path=%2Fvpnjantit#Omidrad2
+vless://fb7af4d4-f35b-11f1-a230-0fe1387db957@144.31.242.20:10004?encryption=none&security=none&type=ws&path=%2Fvpnjantit#Omidrad3
+vless://280613ec-f35e-11f1-b6b8-bf2a42035233@141.98.233.74:10004?encryption=none&security=none&type=ws&path=%2Fvpnjantit#Omidrad4
