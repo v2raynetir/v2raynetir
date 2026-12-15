@@ -1,1 +1,1 @@
-trojan://omidrad1-vpnjantit.com@180.149.44.124:443?security=tls&sni=az1.vpnjantit.com&type=tcp&headerType=none#omidrad1
+trojan://omidrad1-vpnjantit.com@180.149.44.124:443?security=tls&type=tcp&headerType=none#omidrad1
